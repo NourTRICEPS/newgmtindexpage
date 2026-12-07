@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>كن شريكاً — GMT International</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logos/brandlogo.png.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+
+<style>
+  .field textarea {
+    width: 100%;
+    padding: 13px 14px;
+    border-radius: var(--radius-s);
+    border: 1px solid var(--line);
+    background: transparent;
+    color: var(--ink);
+    font-size: 14px;
+    font-family: var(--font-body);
+    resize: vertical;
+    min-height: 130px;
+  }
+  .field textarea:focus { outline: none; border-color: var(--ink); }
+  .login-lang {
+    position: fixed;
+    top: 22px;
+    right: 22px;
+    z-index: 2;
+  }
+</style>
+</head>
+<body>
+
+<div class="login-page">
+  <div class="dots3 dots3--page dots3--pl" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="dots3 dots3--page dots3--pr" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="lang-switch lang-switch--dropdown login-lang" id="langSwitch" role="group" aria-label="اختيار اللغة">
+    <button type="button" class="lang-toggle" id="langToggle" aria-haspopup="true" aria-expanded="false">
+      <img class="lang-flag" id="langToggleFlag" src="assets/flags/tn.svg" alt=""><span class="lang-toggle__label" id="langToggleLabel">العربية</span>
+      <span class="lang-toggle__caret">▾</span>
+    </button>
+    <div class="lang-menu" id="langMenu">
+      <button type="button" data-lang="ar" class="lang-btn is-active"><img class="lang-flag" src="assets/flags/tn.svg" alt="">العربية</button>
+      <button type="button" data-lang="fr" class="lang-btn"><img class="lang-flag" src="assets/flags/fr.svg" alt="">Français</button>
+      <button type="button" data-lang="en" class="lang-btn"><img class="lang-flag" src="assets/flags/gb.svg" alt="">English (UK)</button>
+      <button type="button" data-lang="zh" class="lang-btn"><img class="lang-flag" src="assets/flags/cn.svg" alt="">中文</button>
+      <button type="button" data-lang="it" class="lang-btn"><img class="lang-flag" src="assets/flags/it.svg" alt="">Italiano</button>
+    </div>
+  </div>
+
+  <!-- صورة كاملة تغطي الصفحة كلها والبطاقة البيضاء فوقها: ضع مسارها في src. الفارغ لا يظهر -->
+  <img class="login-bgimg" src="assets/logos/lastfooter.jfif" alt="">
+
+  <div class="login-card">
+    <!-- صورة شفافة (PNG بدون خلفية): ضع مسارها في src. تظهر فوق الزاوية اليسرى للبطاقة. البطاقة تبقى بيضاء -->
+    <img class="login-deco" src="" alt="" onerror="this.style.display='none'">
+    <!-- مكان اللوغو: ضع مسار الصورة في src (مثلاً assets/logos/site-logo.png). الفارغ أو غير الموجود لا يظهر -->
+    <div class="login-card__brand login-card__brand--logo">
+      <img class="login-logo" src="assets/logos/logo-home.png-removebg-.png" alt="GMT International" onerror="this.style.display='none'">
+    </div>
+    <p class="login-card__eyebrow" data-i18n="partner_eyebrow">شراكات جديدة</p>
+
+    <h1 data-i18n="partner_title">هل تريد أن تصبح شريكاً لـ GMT International؟</h1>
+    <p class="login-card__sub" data-i18n="partner_subtitle">عرّفنا بنفسك وبمنتجك، وسيتواصل معك فريقنا لدراسة إمكانية الشراكة.</p>
+
+    <p class="form-status" id="partnerStatus"></p>
+
+    <form id="partnerForm" novalidate>
+      <div class="field">
+        <label for="p_fullname" data-i18n="field_fullname">الاسم الكامل</label>
+        <input type="text" id="p_fullname" name="fullname" required placeholder=" x y  ">
+      </div>
+      <div class="field">
+        <label for="p_company" data-i18n="field_company">اسم الشركة</label>
+        <input type="text" id="p_company" name="company" required placeholder="اسم شركتك">
+      </div>
+      <div class="field">
+        <label for="p_email" data-i18n="field_email">البريد الإلكتروني</label>
+        <input type="email" id="p_email" name="email" required placeholder="name@company.com">
+      </div>
+      <div class="field">
+        <label for="p_product" data-i18n="field_product">قدّم منتجك أو شركتك</label>
+        <textarea id="p_product" name="product" required data-i18n-placeholder="field_product_placeholder" placeholder="اكتب هنا عن منتجك، السوق المستهدف، ولماذا ترى GMT International شريكاً مناسباً..."></textarea>
+      </div>
+
+      <button type="submit" class="login-submit" data-i18n="partner_submit">إرسال طلب الشراكة</button>
+    </form>
+
+    <p class="login-note" data-i18n="partner_note">
+      سيتم فتح تطبيق البريد الإلكتروني لديك لإرسال الطلب مباشرة إلى فريق الشراكات.
+    </p>
+
+    <a href="index.html" class="back-link" data-i18n="back_link">← العودة إلى الموقع الرئيسي</a>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

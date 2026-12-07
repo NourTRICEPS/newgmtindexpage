@@ -1,0 +1,759 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Get Market Today</title>
+<meta name="description" content="GMT International وكالة متخصصة في الميرشاندايزينغ، التوزيع، الترويج الميداني وإدارة نقاط البيع لأكبر العلامات التجارية في تونس.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logos/brandlogo.png.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div id="introScreen" class="intro-screen has-video" aria-hidden="true">
+  <video class="intro-screen__video" id="introVideo" src="assets/intros/thismyintro.mp4" poster="" autoplay muted playsinline preload="auto"></video>
+</div>
+<img class="home-bg-img" id="homeBgImg" src="" alt="" aria-hidden="true">
+<header class="site-header">
+  <nav class="main-nav" id="mainNav">
+    <div class="nav-side nav-side--left">
+    <a href="#hero" data-i18n="nav_home">الرئيسية</a>
+    <a href="#services" data-i18n="nav_services">خدماتنا</a>
+    <a href="#team" class="nav-team-icon" data-i18n-tooltip="tooltip_team" data-tooltip="فريقنا" aria-label="Team">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+    </a>
+    <div class="nav-social">
+      <a href="#" target="_blank" rel="noopener noreferrer" class="nav-social__icon" aria-label="Facebook" title="Facebook">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.5-3.9 3.78-3.9 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.8 8.44-4.94 8.44-9.94z"/></svg>
+      </a>
+      <a href="#" target="_blank" rel="noopener noreferrer" class="nav-social__icon" aria-label="Instagram" title="Instagram">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg>
+      </a>
+      <a href="#" target="_blank" rel="noopener noreferrer" class="nav-social__icon" aria-label="YouTube" title="YouTube">
+        <svg viewBox="0 0 24 24" width="17" height="17" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg>
+      </a>
+      <a href="https://www.linkedin.com/company/get-market-today/about/" target="_blank" rel="noopener noreferrer" class="nav-social__icon" aria-label="LinkedIn" title="LinkedIn">
+        <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+      </a>
+    </div>
+  </div>
+    <div class="nav-side nav-side--right">
+    <a href="#about" data-i18n="nav_about">من نحن</a>
+    <a href="#testimonials" data-i18n="nav_testimonials">آراء العملاء</a>
+    <a href="#contact" data-i18n="nav_contact">تواصل معنا</a>
+    <a href="#partners" class="nav-partner-link" id="navPartnersLink" data-i18n="nav_partners">الشركاء</a>
+    <a href="become-partner.html" class="nav-partner-mobile" data-i18n="partner_nav">كن شريكاً</a>
+    <div class="lang-switch lang-switch--dropdown" id="langSwitch" role="group" aria-label="اختيار اللغة">
+      <button type="button" class="lang-toggle" id="langToggle" aria-haspopup="true" aria-expanded="false">
+        <img class="lang-flag" id="langToggleFlag" src="assets/flags/tn.svg" alt=""><span class="lang-toggle__label" id="langToggleLabel">العربية</span>
+        <span class="lang-toggle__caret">▾</span>
+      </button>
+      <div class="lang-menu" id="langMenu">
+        <button type="button" data-lang="ar" class="lang-btn is-active"><img class="lang-flag" src="assets/flags/tn.svg" alt="">العربية</button>
+        <button type="button" data-lang="fr" class="lang-btn"><img class="lang-flag" src="assets/flags/fr.svg" alt="">Français</button>
+        <button type="button" data-lang="en" class="lang-btn"><img class="lang-flag" src="assets/flags/gb.svg" alt="">English (UK)</button>
+        <button type="button" data-lang="zh" class="lang-btn"><img class="lang-flag" src="assets/flags/cn.svg" alt="">中文</button>
+        <button type="button" data-lang="it" class="lang-btn"><img class="lang-flag" src="assets/flags/it.svg" alt="">Italiano</button>
+      </div>
+    </div>
+    </div>
+  </nav>
+
+  <button class="nav-toggle" id="navToggle" aria-label="فتح القائمة" aria-expanded="false">
+    <span></span>
+  </button>
+</header>
+
+<div class="nav-hint" id="navHint">
+  <img class="hint-img hint-img--left" src="assets/logos/gmt-logo.png.png" alt="" aria-hidden="true">
+  <img class="hint-img hint-img--right" src="assets/logos/homepic.png.jfif" alt="" aria-hidden="true">
+  <span data-i18n="nav_hint_text">يمكنك الوصول لكل المعلومات مباشرة عبر القائمة أعلاه، دون الحاجة للتمرير في الصفحة.</span>
+  <button type="button" class="nav-hint__close" id="navHintClose" aria-label="close">×</button>
+</div>
+<section class="hero" id="hero">
+  <a href="index.html" class="hero-logo" aria-label="GMT International"><img src="assets/logos/gmt-logo.png.png" alt="GMT International"></a>
+  <img src="assets/logos/logo-home.png-removebg-.png" alt="" class="section-watermark" aria-hidden="true">
+  <div class="hero__bg"></div>
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow" data-i18n="hero_eyebrow">وكالة الميرشاندايزينغ والتسويق الميداني — تونس</p>
+      <h1 class="hero__title hero__title--lines">
+        <span class="hero-rotator" id="heroRotator" aria-live="polite">
+          <span class="hero-rotator__item hero-rotator__item--head hero-line--1" data-i18n="hero_line1">Everyday for everyone</span>
+          <span class="hero-rotator__item hero-rotator__item--head hero-line--2" data-i18n="hero_line2">Everything you need to grow your business</span>
+          <span class="hero-rotator__item" data-i18n="hero_line3">We make sure best business solution for our client</span>
+          <span class="hero-rotator__item" data-i18n="hero_line4">We provide creative business</span>
+          <span class="hero-rotator__item" data-i18n="svcdeck_txt_0"></span>
+          <span class="hero-rotator__item" data-i18n="svcdeck_txt_1"></span>
+          <span class="hero-rotator__item" data-i18n="svcdeck_txt_2"></span>
+          <span class="hero-rotator__item" data-i18n="svcdeck_txt_3"></span>
+        </span>
+      </h1>
+      <p class="hero__text" data-i18n="hero_text">
+        منذ 2015، نرافق كبرى العلامات التجارية في تونس داخل نقاط البيع: من الميرشاندايزينغ والتوزيع
+        إلى التدقيق الميداني وبرامج الولاء، بفريق ميداني وتقنية GMT eye لمتابعة أدائك لحظة بلحظة.
+      </p>
+      <a href="#services" class="btn-primary" data-i18n="hero_cta">اكتشف خدماتنا →</a>
+      <a href="#contact" class="hero-panel__cta" data-i18n="hero_panel_cta">اطلب عرض أسعار</a>
+    </div>
+
+    <div class="hero-panel">
+      <img class="hero-bgimg" src="assets/logos/homepic.png.jfif" alt="" aria-hidden="true">  
+      <div class="hero-panel__frame">
+        <div class="hero-panel__dark hero-ribbon-wrap" id="heroCarousel">
+          <div class="hero-ribbon" id="heroRibbon">
+            <div class="hero-ribbon__ring" id="heroRing">
+            <div class="hero-ribbon__card"><img src="assets/logos/ourmissssssion.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/lastactivity.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/lalala.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/facbook.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/natureofb.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/popnatureofb.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/ringgmtbusiness.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/no.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/finalewishle.jfif" alt=""></div> 
+            <div class="hero-ribbon__card"><img src="assets/logos/formations.jfif" alt=""></div> 
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="hero-panel__caption">
+        <h3 id="slideTitle">تغطية ميدانية في كامل الجمهورية</h3>
+        <p id="slideText">أكثر من 500 زيارة أسبوعية لنقاط البيع و10+ شركاء عالميين نثق بمنتجاتهم.</p>
+      </div>
+      <div class="hero-panel__nav">
+        <button type="button" id="prevSlide" aria-label="السابق">←</button>
+        <button type="button" id="nextSlide" aria-label="التالي">→</button>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="partners-strip" id="partners">
+  <div class="partners-strip__head">
+    <h2 class="partners-strip__title" data-i18n="partners_label">شركاؤنا</h2>
+    <a href="become-partner.html" class="partners-strip__join" data-i18n-tooltip="tooltip_partner" data-tooltip="انضم كشريك رسمي معنا">+ <span data-i18n="partner_rail_cta">كن شريكاً</span></a>
+  </div>
+  <div class="partners-strip__viewport">
+    <div class="partners-strip__list">
+      <a class="partners-strip__item" href="https://www.haier-europe.com/" target="_blank" rel="noopener noreferrer" title="Haier Europe">
+      <img src="assets/logos/haier.png" alt="Haier Europe">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/HaierHQ.jpg" alt=""><em>Haier Europe</em></span>
+    </a>
+      <a class="partners-strip__item" href="https://www.geappliances.com/" target="_blank" rel="noopener noreferrer" title="GE Appliances">
+      <img src="assets/logos/ge-app.png" alt="GE Appliances">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/charikaokhra.jfif" alt=""><em>GE Appliances</em></span>
+    </a>
+      <a class="partners-strip__item" href="https://www.hoover-home.com/" target="_blank" rel="noopener noreferrer" title="Hoover">
+      <img src="assets/logos/hooverlogo.png" alt="Hoover">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/charikadajej.jpg" alt=""><em>Hoover</em></span>
+    </a>
+      <a class="partners-strip__item" href="https://www.candy-home.com/" target="_blank" rel="noopener noreferrer" title="Candy">
+      <img src="assets/logos/candy.png.png" alt="Candy">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/candysahbi.jfif" alt=""><em>Candy</em></span>
+    </a>
+      <a class="partners-strip__item" href="https://www.tcl.com/global/en" target="_blank" rel="noopener noreferrer" title="TCL">
+      <img src="assets/logos/tcl.png.png" alt="TCL">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/TCL_(building).png" alt=""><em>TCL</em></span>
+    </a>
+      <a class="partners-strip__item" href="https://www.bic.com/" target="_blank" rel="noopener noreferrer" title="Bic">
+      <img src="assets/logos/bic.png.png" alt="Bic">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/bicahlastilo.avif" alt=""><em>Bic</em></span>
+    </a>
+      <a class="partners-strip__item" href="https://www.fphcare.com/" target="_blank" rel="noopener noreferrer" title="Fisher &amp; Paykel Healthcare">
+      <img src="assets/logos/fisher-paykel.png-removebg.png" alt="Fisher &amp; Paykel Healthcare">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/ahlafisher.jfif" alt=""><em>Fisher &amp; Paykel Healthcare</em></span>
+    </a>
+      <a class="partners-strip__item" href="https://www.zerowatt.it/" target="_blank" rel="noopener noreferrer" title="Zerowatt">
+      <img src="assets/logos/zerowattsense.png.png" alt="Zerowatt">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/nsitchsmo.jpg" alt=""><em>Zerowatt</em></span>
+    </a>
+      <a class="partners-strip__item partners-strip__item--slot" href="#partner-slot-1" title="Partner 9">
+      <img src="assets/logos/arg.png" alt="Partner 9">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/argniaw kava.jpg" alt=""><em>Partner 9</em></span>
+    </a>
+      <a class="partners-strip__item partners-strip__item--slot" href="#partner-slot-2" title="Partner 10">
+      <img src="assets/logos/rosro.png" alt="Partner 10">
+      <span class="partner-portrait" aria-hidden="true"><img src="assets/logos/roisespic.jfif" alt=""><em>Partner 10</em></span>
+    </a>
+  </div>
+  </div>
+</section>
+
+<div class="partner-strip">
+  <div class="partner-strip__track">
+    <span>Haier Europe</span><span>GE Appliances</span><span>Hoover</span><span>Candy</span>
+    <span>TCL</span><span>Bic</span><span>Fisher &amp; Paykel Healthcare</span><span>Zerowatt</span>
+  </div>
+</div>
+<div class="gmt-divider" aria-hidden="true"><i></i><i></i></div>
+
+<section class="section" id="services">
+  <div class="dots3 dots3--r" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img src="assets/logos/site-logo.png" alt="" class="section-watermark" aria-hidden="true">
+
+  <div class="services-intro">
+    <div class="section-head">
+      <p class="eyebrow" data-i18n="services_eyebrow">خدماتنا</p>
+      <p data-i18n="services_subtitle">ثماني خدمات متكاملة تغطي رحلة منتجك من المستودع إلى يد المستهلك.</p>
+    </div>
+  </div>
+  <div class="services-grid" id="servicesGrid">
+    <article class="service-card">
+      <div class="service-card__num"><img src="assets/logos/store.png.png " alt="" width="80"></div>
+      <h3 data-i18n="svc1_title">الميرشاندايزينغ</h3>
+      <p data-i18n="svc1_text">عرض منتجاتك بالشكل الذي يجعلها تتميّز فعلياً على الرفوف.</p>
+      <button type="button" class="service-card__play"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+      <div class="service-card__info" hidden>
+        <img class="svc-sticker" src="assets/gem/jfififi.png" alt="">
+        <h4 class="svc-vid__headline" data-i18n="svc1_win_title">Make your brand stand out</h4>
+        <div class="svc-vid__text">
+          <p>Helping your brand stand out from the crowd
+Make your brand stand out
+
+We pride ourselves on our expertise in visual merchandising in order to drive sales for our client’s brands and help them stand out from the crowd.
+
+In regards to merchandising, we have recognized that positioning is key in reaching your target audience. From strategies involving merchandise design, such as availability, display, positioning, In Store location..., there are some serious tactical procedures behind merchandising your product in-store.
+
+Make your brands more visible to consumers
+
+A brand can often find it difficult to secure the desired space, which is the first hurdle, but then understanding which products to display where can be a minefield.
+
+Visibility is a major player in maximizing those sales opportunities within the merchandising business. Working with a field force agency and using retail merchandising services can enable your brand to negotiate the best placement and strategize which products will sell more successfully at different points in the store.
+
+Enhancing Brand Visibility Through Strategic Merchandising in Tunisia
+
+With strong expertise in merchandising Tunisie, GMT International is a leading agence merchandising Tunisie that delivers effective trade marketing Tunisie strategies and retail execution Tunisia solutions to enhance brand presence, optimize shelf management, and maximize sales performance in competitive retail environments.
+
+Merchandising Tunisie & Retail Execution Excellence
+
+With strong expertise in merchandising Tunisie, GMT International is a leading agence merchandising Tunisie that delivers effective trade marketing Tunisie strategies and retail execution Tunisia solutions to enhance brand presence, optimize shelf management, and maximize sales performance in competitive retail environments.
+
+In today’s highly competitive retail landscape, brands in Tunisia face constant challenges in securing visibility, maintaining shelf space, and influencing purchasing decisions at the point of sale. GMT International supports companies by implementing structured merchandising operations that ensure the right product is placed in the right location, at the right time, with the right visibility.
+
+Our approach to trade marketing Tunisie focuses on combining field execution, strategic planning, and data-driven insights to improve in-store performance. Through continuous monitoring and field teams, we help brands achieve stronger distribution coverage and better product rotation in all retail channels including supermarkets, convenience stores, and traditional trade.
+
+As a specialized agency merchandising Tunisie, GMT International deploys trained field merchandisers who ensure optimal shelf organization, product availability, planogram compliance, and promotional implementation. This guarantees that each brand maintains a strong and consistent presence across all points of sale.
+
+Our retail execution Tunisia services are designed to bridge the gap between brand strategy and in-store reality. We focus on execution excellence by improving visibility, ensuring compliance with merchandising guidelines, and enhancing the overall shopping experience for consumers.
+
+In addition, GMT International provides detailed reporting and performance tracking to help brands measure the impact of their merchandising and trade marketing activities. This allows for continuous optimization and better decision-making based on real market data.
+
+Why Merchandising Matters in Tunisia
+
+Merchandising plays a critical role in influencing customer behavior at the point of sale. In Tunisia’s fast-moving consumer goods (FMCG) sector, product visibility and shelf placement directly impact sales performance. A well-executed merchandising strategy can significantly increase brand awareness and conversion rates.
+
+By partnering with GMT International, brands benefit from a professional agency merchandising Tunisie that understands local market dynamics, consumer behavior, and retail challenges. Our mission is to transform every retail space into a powerful sales opportunity.
+
+Our Commitment to Excellence
+
+GMT International is committed to delivering high-quality merchandising Tunisie services that align with international standards while adapting to the Tunisian market. Our teams are trained to execute with precision, consistency, and efficiency across all retail environments.
+
+Whether it is trade marketing Tunisie campaigns, in-store promotions, or retail execution Tunisia projects, we ensure that every action contributes directly to brand growth and market performance.</p>
+        </div>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-card__num"><img src="assets/logos/setup.png.png" alt="" width="80"></div>
+      <h3 data-i18n="svc2_title">البراندينغ وتركيب PLV</h3>
+      <p data-i18n="svc2_text">مساعدة علامتك على البروز داخل المتجر بمواد عرض احترافية.</p>
+      <button type="button" class="service-card__play"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+      <div class="service-card__info" hidden>
+        <img class="svc-sticker" src="assets/gem/brandinggemgem-removebg-preview.png" alt="">
+        <h4 class="svc-vid__headline" data-i18n="svc2_win_title">Helping your brand stand out</h4>
+        <div class="svc-vid__text">
+          <p>Helping your brand standout in store
+How our field team can help your brand
+
+Our field team will ensure your brand achieves strong compliance with its Branding Materials and retail POS and that your brand has the highest return from the stands. As well as working with the store to negotiate the best spot for the stands and the products, maintain them and ensure they are fully stocked all the time.
+
+With access to your Market’s specific data, our field team manager can provide face-to-face assistance with product placement and visual merchandising. This may include POP's & standing shop display units and additional POS solutions.
+
+Placing your brand in front of the customer
+
+Placement in store is crucial for the success of products, however sometimes just being placed on the shelf isn’t enough
+
+FSDU’s and POP are an ideal solution to provide an additional an additional contribution to purchase your products. Retail free standing display units can be placed in key areas where your brand may not have been able to target before and potentially reach a new audience. This can include near the shop’s entrance, near related products or most evidently near the checkout, to encourage impulse purchasing.
+
+We understand the cost impact of utilizing FSDU’s. Utilizing predictive analytics to create more effective store lists, based on insights from previous campaigns, we deliver improved ROI for your brand.</p>
+        </div>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-card__num"><img src="assets/logos/ooooooooo.png.png" alt="" width="80"></div>
+      <h3 data-i18n="svc3_title">التوزيع</h3>
+      <p data-i18n="svc3_text">جعل منتجاتك في متناول المستهلك أينما كان.</p>
+      <button type="button" class="service-card__play"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+      <div class="service-card__info" hidden>
+        <img class="svc-sticker" src="assets/gem/gemdiss-removebg-preview.png" alt="">
+        <h4 class="svc-vid__headline" data-i18n="svc3_win_title">Making your brand accessible to consumers</h4>
+        <div class="svc-vid__text">
+          <p>Making your brand accessible to consumers
+Make yourself present in front of the customer
+
+Don’t be the brand with low stock level. It may force your customer to shop elsewhere.
+
+Availability plays a major role when it comes to your products’ success. Maintaining stock levels and having quick access to products for when they reach minimum stock level, which can occur before the reorder point, is crucial to retain customer loyalty.
+
+Our team uses data to quickly identify any on-shelf availability issues and acts quickly to get these filled; ensuring maximum stock levels so you can guarantee maximum availability for your brand.
+
+Our team are experts in ensuring maximum availability
+
+Our expert team work closely with your distributors & logistic partners to ensure that the supply chain is effective, and you avoid any out-of-stock situations.
+
+Plus, thanks to our innovative GMT eye software, we have access to real-time data which allows thorough stock level management so we can help you avoid insufficient stock level related issues.
+
+With such a detailed visual on data at store level, it also means we can differentiate between stores and their needs – meaning different stores have the correct products and correct inventory stock level available in time.</p>
+        </div>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-card__num"><img src="assets/logos/promoter.png" alt="" width="80"></div>
+      <h3 data-i18n="svc4_title">مروّجون ميدانيون</h3>
+      <p data-i18n="svc4_text">سفراء علامتك يتمتعون بخبرة بيعية واسعة داخل نقاط البيع.</p>
+      <button type="button" class="service-card__play"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+      <div class="service-card__info" hidden>
+        <img class="svc-sticker" src="assets/gem/instoregem-removebg-preview.png" alt="">
+        <h4 class="svc-vid__headline" data-i18n="svc4_win_title">Highly skilled and trained promoters & ambassadors</h4>
+        <div class="svc-vid__text">
+          <p>highly skilled and trained promoters&ambassadors
+Make yourself present in front of the customer
+
+We understand that a sales promoter is the Brand’s sales representative and is effectively trained to influence customers in the store by demonstrating the features and benefits of the products compared to its competitors.
+
+Currently companies are experiencing challenges in recruiting, managing and retaining in-store sales promoters and In-Store Promotion. GMT offers a fully functional outsourcing solution that delivers guaranteed sales results. In turn this creates the opportunity for larger budget allocation to this area of business as well as a greater return on investment (ROI).
+
+Our ambassadors have extensive sales experience and brand awareness.
+
+Whether your goal is to do a revenue drive, launch a new product or to create a sustainable In–Store sales force,we can provide you with an enthusiastic, professional and well trained team brand ambassadors / promoters with extensive sales experience. We train our ambassadors to compliment the customers shopping experience by providing detailed product information and assisting customers in making purchase decisions. We tailor your promotion to deliver the desired brand interaction.
+
+They are trained to compliment the customers shopping experience. This means providing detailed product information and assist customers in making purchase decisions.
+
+We align their attire and activities with your brand strategy. In addition, we tailor your promotion to deliver the desired brand interaction.</p>
+        </div>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-card__num"><img src="assets/logos/audit.png" alt="" width="80"></div>
+      <h3 data-i18n="svc5_title">تدقيق واستطلاعات السوق</h3>
+      <p data-i18n="svc5_text">جمع معطيات دقيقة عبر شبكة واسعة من تجار التجزئة.</p>
+      <!-- زر تفاصيل هذه الخطوة: يفتح نافذة بالنص المكتوب في service-card__info أسفله -->
+      <button type="button" class="service-card__play"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+      <div class="service-card__info" hidden>
+        <img class="svc-sticker" src="assets/gem/retailgemaudit-removebg-preview.png" alt="">
+        <h4 class="svc-vid__headline" data-i18n="svc5_win_title">Gathering insight across a wide range of retailers</h4>
+        <div class="svc-vid__text">
+          <p>Gathering insight across a wide range of retailers
+Make yourself present in front of the customer
+
+At GMT, we conduct store audits across a wide variety of retailers on our client’s behalf.
+
+The insight that we generate from these Market retail store audits helps gather data on; POS compliance, Store standards and Competitor insights, which consequently helps your brands improve their store presence which aids customer engagement.</p>
+        </div>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-card__num"><img src="assets/logos/dataa.png" alt="" width="80"></div>
+      <h3 data-i18n="svc6_title">تحليل ومعالجة البيانات EPOS</h3>
+      <p data-i18n="svc6_text">تتبّع تطور وأداء منتجاتك بمؤشرات واضحة وقابلة للقياس.</p>
+      <button type="button" class="service-card__play"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+      <div class="service-card__info" hidden>
+        <img class="svc-sticker" src="assets/gem/analysis-removebg-preview.png" alt="">
+        <h4 class="svc-vid__headline" data-i18n="svc6_win_title">GMT eye: our bespoke software using live data</h4>
+        <div class="svc-vid__text">
+          <p>GMT eye
+Our bespoke software using live stored data
+
+GMT eye can provide data and feedback for the following key areas:
+
+Product Performance – The system automatically provides dashboards and reports that enables our Partners & our Team Manager & Supervisor to monitor all of the product's categories to review how they are performing aligned to ranging and expected sales, under-performing products are readily identified and a corrective action plan can be put in place.
+
+Promotional Activity – GMT Eye also monitors promotional compliance, highlighting products that are not reaching expected sales uplift for the size or profile of store, this enables us to deliver a plan in order to ensure that promotional sales are driven to expectations before it’s too late and the cycle has closed, driving sales and ensuring store are not left with large post promotional stock profiles.
+
+Stock & Availability management is also controlled as part of GMT Eye, profiling stock to store sales and hence ensuring that Stocks are maintained at reassuring and adequate levels.
+
+How does TSeye help?
+
+The data that GMT collects, using GMT Eye, including all the above, can then be compiled into a report. Those reports inform you of the general performance of your market, the problems identified and how they were resolved. It is laid out in an easy to read and easy to navigate manner to increase understanding and minimize the possibility of re-occurrence.
+
+Our newly developed reporting is able to track New Product Development (NPD) performance, promotional performance, supply chain insights and in-store scorecards.
+
+Working on our experience in the field and in retail, we have developed our unique GMT eye retail data tool.
+
+This enables us to offer a service to our clients by using Market data to identify issues at individual Category’s SKU level, intelligently improving availability on behalf of our clients.
+
+Using GMTeye, combined with our Experience in the trade, allows us access to live & real retail data. By capturing interventions at SKU level through our retail data services, we are able to provide clients with an accurate ROI to effectively plan for ongoing campaigns.</p>
+        </div>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-card__num"><img src="assets/logos/loyal.png.png" alt="" width="80"></div>
+      <h3 data-i18n="svc7_title">برامج الحوافز والولاء</h3>
+      <p data-i18n="svc7_text">مكافآت تحفيزية تبني ولاءً حقيقياً تجاه علامتك.</p>
+      <button type="button" class="service-card__play"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+      <div class="service-card__info" hidden>
+        <img class="svc-sticker" src="assets/gem/gemloyalty-removebg-preview.png" alt="">
+        <h4 class="svc-vid__headline" data-i18n="svc7_win_title">Motivational rewards that work and cultivate loyalty</h4>
+        <div class="svc-vid__text">
+          <p>Motivational Rewards that Work and Cultivate Loyalty
+Make yourself present in front of the customer
+
+The team here at GMT don’t just create and manage B2B loyalty and performance reward programs – they re-engineer the very idea of loyalty and incentives. They are perfectionists. Experts. Only using best practices by continuously researching and analyzing behavioral patterns and their effects on motivation, performance and ultimately loyalty. Always looking to push the boundaries of motivation, performance and B2B loyalty.
+
+It is this innovative, passionate and ground-breaking research that drives them to re-engineer B2B loyalty programs, motivational rewards, sales incentives, e-learning, corporate incentive travel and employee engagement programs like no one else.
+
+innovative bespoke loyalty
+
+GMT, creates and delivers innovative bespoke loyalty marketing programs, ranging from full-service incentive and business to business loyalty solutions through to short-term tactical sales promotions. Our dedicated team of practitioners can manage your entire reward and recognition program, or specific components, including strategic input into the design of the incentive; customized and secure website development allowing participants to engage with your program online; mobile communication; individual goal setter and tracker, reward fulfilment, and complete data upload management.</p>
+        </div>
+      </div>
+    </article>
+    <article class="service-card">
+      <div class="service-card__num"><img src="assets/logos/training.png.png" alt="" width="80"></div>
+      <h3 data-i18n="svc8_title">التدريب والفعاليات الميدانية</h3>
+      <p data-i18n="svc8_text">تكوين الفرق الميدانية لخدمة أفضل لأعمالك.</p>
+      <button type="button" class="service-card__play"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+      <div class="service-card__info" hidden>
+        <img class="svc-sticker" src="assets/gem/gemevents-removebg-preview.png" alt="">
+        <h4 class="svc-vid__headline" data-i18n="svc8_win_title">Training workers will help your business improve productivity</h4>
+        <div class="svc-vid__text">
+          <p>Training workers will help your business improve productivity
+Make yourself present in front of the customer
+
+Our solution allows you to easily manage your Incentive & Loyalty Programs in the cloud. Plan, implement and execute a variety of programs - from physical rewards, virtual rewards, eCards and more. We will help you stand out with new offerings such as our signature Feature Cards and Game-ified promotions.
+
+Training workers will help your business's performance to increase overall revenues, it helps users develop, retain and reuse information needed to perform their jobs.</p>
+        </div>
+      </div>
+    </article>
+  </div>
+  <div class="services-controls">
+    <div class="services-steps" id="servicesSteps"></div>
+    <button type="button" class="services-steps__video" id="servicesVideoBtn"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 7.6v.2"/></svg><span data-i18n="svc_video_btn">Details</span></button>
+    <button type="button" class="btn-primary services-see-all" id="servicesSeeAll" data-i18n="services_see_all">عرض كل الخدمات</button>
+  </div>
+</section>
+<div class="gmt-divider" aria-hidden="true"><i></i><i></i></div>
+<section class="ai-section" id="ai-channels">
+  <div class="ai-section__inner">
+    <div class="ai-video" id="aiVideo">
+      <video src="assets/intros/aii.mp4" poster="" playsinline loop preload="metadata" autoplay muted loop></video>
+      <button type="button" class="ai-video__play" aria-label="Play"><svg viewBox="0 0 24 24" width="26" height="26" fill="currentColor"><path d="M8 5v14l11-7z"/></svg></button>
+    </div>
+    <div class="ai-copy">
+      <h2 class="ai-copy__title" data-i18n="ai_title">دخلت علامتك التجارية إلى ساحة المحادثات</h2>
+      <p class="ai-copy__text"><span data-i18n="ai_text1">عزّز فرص اكتشاف متجرك عبر قنوات الذكاء الاصطناعي. يُتم المتسوقون عملية الدفع مباشرةً من داخل الدردشة، دون أي تدخّل منك. كل ذلك بدعم من</span> <a href="https://www.shopify.com/fr/agentic-storefronts" target="_blank" rel="noopener noreferrer" data-i18n="ai_link">واجهات المتاجر القائمة على وكلاء الذكاء الاصطناعي</a>.</p>
+      <div class="ai-logos">
+        <div class="ai-logo"><img src="assets/logos/chatyatahfoun (1).png" alt="ChatGPT"><span>ChatGPT</span></div>
+        <div class="ai-logo"><img src="assets/logos/Google_Gemini_icon_2025.svg.webp" alt="Gemini"><span>Gemini</span></div>
+        <div class="ai-logo"><img src="assets/logos/perplexityblue.png" alt="Perplexity"><span>Perplexity</span></div>
+        <div class="ai-logo"><img src="assets/logos/Copilot-Logo-768x432-1.png" alt="Copilot"><span>Copilot</span></div>
+        <div class="ai-logo"><img src="assets/logos/ayajech.png" alt="Claude"><span>Claude</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="workflow-modal" id="workflowModal" aria-hidden="true">
+  <div class="workflow-modal__panel">
+    <button type="button" class="workflow-modal__close" id="workflowModalClose" aria-label="close">×</button>
+    <video src="assets/intros/gmt_ai_portrait.mp4" class="workflow-modal__video video-placeholder__video" controls playsinline autoplay muted loop></video>
+    <button type="button" class="workflow-modal__discover" id="workflowDiscoverMore" data-i18n="services_discover_more">Discover more</button>
+  </div>
+</div>
+<div class="gmt-divider" aria-hidden="true"><i></i><i></i></div>
+<section class="eye-section" id="gmt-eye">
+  <img src="assets/logos/site-logo.png" alt="" class="section-watermark" aria-hidden="true">
+  <div class="eye-section__glow"></div>
+  <div class="eye-section__inner">
+    <div>
+      <p class="eyebrow eye-section__eyebrow" data-i18n="eye_eyebrow">تقنية GMT eye</p>
+      <h2 class="eye-section__title-wrap">
+        <span class="eye-title-wave">
+          <svg class="eye-title-wave-svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
+            <path d="M0,60 C150,110 300,10 450,60 C600,110 750,10 900,60 C1050,110 1150,30 1200,60 L1200,120 L0,120 Z"/>
+            <path d="M1200,60 C1350,110 1500,10 1650,60 C1800,110 1950,10 2100,60 C2250,110 2350,30 2400,60 L2400,120 L1200,120 Z"/>
+          </svg>
+        </span>
+        <span class="eye-title-rotate" id="eyeTitleRotate" data-i18n="eye_title">راقب أداء منتجاتك في السوق لحظة بلحظة</span>
+      </h2>
+      <p data-i18n="eye_text">
+        منصة GMT eye تعرض بيانات حيّة عن منتجات عملائنا، وتحلّل معطيات المبيعات لرصد الاتجاهات
+        وتوفير اختصارات للمعلومات التي يحتاجها فريقنا الميداني يومياً. الدخول مخصص حصرياً
+        لعملائنا الحاليين.
+      </p>
+      <ul class="eye-section__features">
+        <li data-i18n="eye_feat1">◆ متابعة المخزون داخل نقاط البيع في الوقت الحقيقي</li>
+        <li data-i18n="eye_feat2">◆ تحليلات تنبؤية لأداء المبيعات</li>
+        <li data-i18n="eye_feat3">◆ تقارير ميدانية فورية لفريق المبيعات</li>
+      </ul>
+      <button type="button" class="eye-section__discover" id="eyeDiscoverBtn" data-i18n="services_discover_more">Discover more</button>
+    </div>
+    <div class="eye-section__panel">
+      <h3 data-i18n="eye_panel_title">دخول العملاء</h3>
+      <p data-i18n="eye_panel_text">هذا الدخول مخصص للعملاء الحاصلين على حساب فقط، ولا يشمل إمكانية إنشاء حساب جديد.</p>
+      <a href="login.html" class="btn-primary" data-i18n="eye_panel_btn">تسجيل الدخول إلى GMT eye</a>
+    </div>
+  </div>
+</section>
+<div class="workflow-modal" id="eyeVideoModal" aria-hidden="true">
+  <div class="workflow-modal__panel workflow-modal__panel--clean">
+    <button type="button" class="workflow-modal__close" id="eyeVideoModalClose" aria-label="close">×</button>
+    <video src="" class="workflow-modal__video video-placeholder__video" controls playsinline></video>
+    <p class="workflow-modal__note" data-i18n="video_placeholder_label">مكان مخصص للفيديو</p>
+  </div>
+</div>
+<div class="workflow-modal" id="teamModal" aria-hidden="true">
+  <div class="workflow-modal__panel workflow-modal__panel--clean">
+    <button type="button" class="workflow-modal__close" id="teamModalClose" aria-label="close">×</button>
+    <img src="" alt="GMT team" class="team-modal__img">
+  </div>
+</div>
+<div class="gmt-divider" aria-hidden="true"><i></i><i></i></div>
+<section class="section" id="about">
+  <div class="dots3 dots3--l" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="about-head-logo"><img src="assets/logos/logo-home.png-removebg-.png" alt="GMT International"></div>
+  <img class="about-bg-img" src="assets/logos/handsup.jfif" alt="" aria-hidden="true">
+  <div class="about">
+    <div>
+      <p class="eyebrow" data-i18n="about_eyebrow">من نحن</p>
+      <h2 class="heading-with-worker">
+        <span class="hero__title-rotate about-rotate" id="aboutRotate" data-i18n="about_rot_1">ابدأ الآن</span>
+        <svg class="heading-worker" viewBox="0 0 40 40" width="16" height="16"><circle cx="12" cy="8" r="4" fill="#E53935"/><path d="M6 34 C6 22 8 16 12 16 C16 16 18 22 18 34 Z" fill="#E53935"/><rect x="17" y="14" width="10" height="10" rx="1.5" fill="#2E9E4A"/><rect x="16" y="12" width="12" height="3" rx="1" fill="#F2B705"/></svg>
+      </h2>
+      <p data-i18n="about_p1">منذ تأسيسنا سنة 2015، نفخر بالعلاقات التي بنيناها مع العاملين داخل نقاط البيع، ما يمكّننا من تحقيق أقصى استفادة من كل زيارة وضمان أعلى مستوى خدمة ممكن.</p>
+      <p data-i18n="about_p2">نحب أن نصبح جزءاً من فريق عملائنا، وهذا يجعل موظفينا منغمسين فعلاً في ثقافة العلامة التجارية، فنفهم متطلبات كل حملة بدقة.</p>
+      <div class="stat-grid">
+        <div><strong>+24</strong><span data-i18n="stat1">مشروعاً سنوياً</span></div>
+        <div><strong>100+</strong><span data-i18n="stat2">موظف بدوام كامل</span></div>
+        <div><strong>500+</strong><span data-i18n="stat3">زيارة أسبوعية لنقاط البيع</span></div>
+        <div><strong>+9</strong><span data-i18n="stat4">سنوات من الخبرة</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="gmt-divider" aria-hidden="true"><i></i><i></i></div>
+<section class="section why-section" id="why">
+  <img class="why-bgimg" src="" alt="" aria-hidden="true">
+  <div class="dots3 dots3--r" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="why-panel">
+    <div class="section-head why-head">
+      <h2 class="why-title"><span class="why-title__a" data-i18n="why_title_a">Why</span><span class="why-title__b" data-i18n="why_title_b">choose us</span></h2>
+    </div>
+    <div class="why-graph" id="whyGraph" aria-label="Network graph">
+      <canvas class="why-graph__canvas" id="whyGraphCanvas"></canvas>
+      <ol class="why-graph__list" id="whyGraphList"></ol>
+      <div class="why-graph__info" id="whyGraphInfo"><b></b><span></span></div>
+    </div>
+    <div class="why-perks">
+      <div class="why-perk"><span class="why-perk__n"> <img src="assets/logos/disisisissiisissiisis.png"  width="45"> </span><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 12l-8 8-9-9V4h7l10 8z"/><circle cx="8" cy="8" r="1.5"/></svg><h3 data-i18n="perk1_t">الخصومات</h3><p data-i18n="perk1_d"></p></div>
+      <div class="why-perk"><span class="why-perk__n"><img src="assets/logos/ohpitty.png" alt="" width="45"></span><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><h3 data-i18n="perk2_t">التحليل</h3><p data-i18n="perk2_d"></p></div>
+      <div class="why-perk"><span class="why-perk__n"><img src="assets/logos/ohmerch.png" alt="" width="45"></span><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 11v3a1 1 0 001 1h3l6 4V6L7 10H4a1 1 0 00-1 1z"/><path d="M17 8a5 5 0 010 8"/></svg><h3 data-i18n="perk3_t">التسويق</h3><p data-i18n="perk3_d"></p></div>
+      <div class="why-perk"><span class="why-perk__n"><img src="assets/logos/ohpretty.png" alt="" width="45"></span><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5L7 22l5-3 5 3-1.5-7.5"/></svg><h3 data-i18n="perk4_t">جوائز الوفاء</h3><p data-i18n="perk4_d"></p></div>
+    </div>
+  </div>
+</section>
+<div class="gmt-divider" aria-hidden="true"><i></i><i></i></div>
+<section class="section section--tight team-section" id="team">
+  <div class="dots3 dots3--r" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="team-zone">
+  <img class="team-zone__bg" src="assets/logos/team-scaled.webp" alt="" aria-hidden="true">
+  <div class="section-head team-join-head">
+    <h2 class="team-join" data-i18n="team_join">Be part of the team</h2>
+  </div>
+  <div class="team-panel">
+    <div class="team-panel__bg-wrap"><img class="team-panel__bg" src="assets/logos/team-scaled.webp" alt="" aria-hidden="true"></div>
+    <div class="team-director">
+      <span class="team-director__badge">★ CEO</span>
+      <div class="team-director__photo">
+        <img src="assets/logos/nyguhjk.png" alt="" class="team-director__img">
+        <span class="team-director__initial"></span>
+      </div>
+      <h3 class="team-director__name">M</h3>
+      <p class="team-director__role">General Manager</p>
+    </div>
+    <div class="team-connector" aria-hidden="true"></div>
+    <div class="team-grid team-grid--chain">
+      <div class="team-member" tabindex="0">
+        <span class="team-member__photo"><img src="assets/logos/teamiconfemale.png" alt="" class="team-member__img"><span class="team-member__initial"></span></span>
+        <h4 class="team-member__name">N</h4>
+        <p class="team-member__role">DATA</p>
+      </div>
+      <div class="team-member" tabindex="0">
+        <span class="team-member__photo"><img src="assets/logos/teamiconsmale.png" alt="" class="team-member__img"><span class="team-member__initial"></span></span>
+        <h4 class="team-member__name">J</h4>
+        <p class="team-member__role">TCL ASSISTANT</p>
+      </div>
+      <div class="team-member" tabindex="0">
+        <span class="team-member__photo"><img src="assets/logos/teamiconsmale.png" alt="" class="team-member__img"><span class="team-member__initial"></span></span>
+        <h4 class="team-member__name">N</h4>
+        <p class="team-member__role">ASSISTANT WEB</p>
+      </div>
+      <div class="team-member" tabindex="0">
+        <span class="team-member__photo"><img src="assets/logos/teamiconfemale.png" alt="" class="team-member__img"><span class="team-member__initial"></span></span>
+        <h4 class="team-member__name">A</h4>
+        <p class="team-member__role">DATA</p>
+      </div>
+      <div class="team-member" tabindex="0">
+        <span class="team-member__photo"><img src="assets/logos/teamiconfemale.png" alt="" class="team-member__img"><span class="team-member__initial"></span></span>
+        <h4 class="team-member__name">O</h4>
+        <p class="team-member__role">DIGITAL</p>
+      </div>
+    </div>
+  </div>
+  <div class="team-more-wrap"><button type="button" class="team-more-btn" id="teamMoreBtn" data-i18n="team_show_more">Show more</button></div>
+  <div class="team-discover-wrap">
+    <a href="https://www.linkedin.com/company/get-market-today/about/" target="_blank" rel="noopener noreferrer" class="services-discover-btn" id="teamDiscoverBtn" data-i18n="services_discover_more">Discover more</a>
+  </div>
+</div>
+  <div class="team-logo-slot"><img src="assets/logos/logo-home.png-removebg-.png" alt="GMT logo"></div>
+  <p class="team-logo-caption">Digital Software Marketing</p>
+</section>
+<div class="gmt-divider" aria-hidden="true"><i></i><i></i></div>
+<section class="section" id="testimonials">
+  <div class="dots3 dots3--l" aria-hidden="true"><i></i><i></i><i></i></div>
+  <img class="testi-side-img" src="" alt="" aria-hidden="true">
+  <img class="section-bg-img" src="" alt="" aria-hidden="true">
+  <img src="assets/logos/site-logo.png" alt="" class="section-watermark" aria-hidden="true">
+  <div class="section-head">
+    <p class="eyebrow" data-i18n="testi_eyebrow">آراء العملاء</p>
+    <h2 data-i18n="testi_title">قصص من عملاء وثقوا بفريقنا الميداني</h2>
+  </div>
+
+  <div class="testi-grid">
+    <div class="testi-card">
+      <span class="testi-card__mark">"</span>
+      <div class="testi-card__logo"><img src="assets/logos/haier.png" alt="Haier"></div>  
+      <p data-i18n="testi1">فريق GMT عنصر أساسي في تحقيق توزيع سريع وامتثال ممتاز للمساحات المخصصة لمنتجاتنا. علاقاتهم القوية داخل نقاط البيع تجعلهم امتداداً حقيقياً لفريق مبيعاتنا.</p>
+      <div class="testi-card__who">
+        <svg viewBox="0 0 100 30" width="80"><text x="50" y="20" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="13" fill="#C9C4E8">Haier</text></svg>
+      </div>
+    </div>
+    <div class="testi-card">
+      <span class="testi-card__mark">"</span>
+      <div class="testi-card__logo"><img src="assets/logos/tcl.png.png" alt="TCL"></div>  
+      <p data-i18n="testi2">يسعدنا العمل معكم، ونقدّر الجدية والاحترام المتبادل، دون أن ننسى الكفاءة والمهنية العالية في كل مهمة.</p>
+      <div class="testi-card__who">
+        <svg viewBox="0 0 100 30" width="80"><text x="50" y="20" text-anchor="middle" font-family="Poppins" font-weight="800" font-size="15" fill="#C9C4E8">TCL</text></svg>
+      </div>
+    </div>
+    <div class="testi-card">
+      <span class="testi-card__mark">"</span>
+      <div class="testi-card__logo"><img src="assets/logos/hooverlogo.png" alt="Hoover"></div>  <!-- لوغو Hoover: ضع المسار في src -->
+      <p data-i18n="testi3">كان الفريق الميداني عنصراً أساسياً في نمونا السريع، من خلال ضمان توفر منتجاتنا الدائم على الرفوف.</p>
+      <div class="testi-card__who">
+        <svg viewBox="0 0 100 30" width="80"><text x="50" y="20" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="13" fill="#C9C4E8">Hoover</text></svg>
+      </div>
+    </div>
+    <div class="testi-card">
+      <span class="testi-card__mark">"</span>
+      <div class="testi-card__logo"><img src="assets/logos/candy.png.png" alt="Candy"></div>  <!-- لوغو Candy: ضع المسار في src -->
+      <p data-i18n="testi4">العمل مع GMT وفرق المتاجر انعكس مباشرة على تحسّن أداء علامتنا في تجار التجزئة الذين استهدفناهم.</p>
+      <div class="testi-card__who">
+        <svg viewBox="0 0 100 30" width="80"><text x="50" y="20" text-anchor="middle" font-family="Poppins" font-weight="700" font-size="13" fill="#C9C4E8">Candy</text></svg>
+      </div>
+    </div>
+  </div>
+  <div class="feedback-area">
+    <h3 data-i18n="feedback_title">شاركنا رأيك</h3>
+    <p data-i18n="feedback_subtitle">هل تعاملت مع فريق GMT؟ أخبرنا برأيك باختصار.</p>
+    <p class="form-status" id="feedbackStatus"></p>
+    <form id="feedbackForm" class="feedback-form" novalidate>
+      <input type="text" id="fb_name" required data-i18n-placeholder="feedback_name_placeholder" placeholder="اسمك">
+      <textarea id="fb_message" required data-i18n-placeholder="feedback_message_placeholder" placeholder="رأيك بإيجاز..."></textarea>
+      <button type="submit" data-i18n="feedback_submit">إرسال الرأي</button>
+    </form>
+  </div>
+  <div class="ask-ai">
+    <div class="ask-ai__logos ask-ai__logos--top" aria-hidden="true">
+      <img src="assets/logos/" alt="ChatGPT" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='assets/logos/chatgpt.svg'}else{this.remove()}">
+      <img src="assets/logos/" alt="Claude" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='assets/logos/claude.svg'}else{this.remove()}">
+    </div>
+    <div class="ask-ai__row">
+    <a class="ask-ai__btn" id="askGpt" target="_blank" rel="noopener noreferrer"
+       href="https://chatgpt.com/?q=Tell%20me%20about%20GMT%20International%2C%20the%20field%20marketing%20and%20retail%20execution%20company%20in%20Tunisia%20(gmt-tn.com)">
+      <span class="ask-ai__logo"><img src="assets/logos/chatyatahfoun (1).png" alt="ChatGPT" onerror="this.parentNode.classList.add('is-empty');this.remove()"></span>
+      <span data-i18n="ask_gpt">Ask ChatGPT about GMT International</span>
+    </a>
+    <a class="ask-ai__btn" id="askClaude" target="_blank" rel="noopener noreferrer"
+       href="https://claude.ai/new?q=Tell%20me%20about%20GMT%20International%2C%20the%20field%20marketing%20and%20retail%20execution%20company%20in%20Tunisia%20(gmt-tn.com)">
+      <span class="ask-ai__logo"><img src="assets/logos/claude-transparent-512.png" alt="Claude" onerror="this.parentNode.classList.add('is-empty');this.remove()"></span>
+      <span data-i18n="ask_claude">Ask Claude about GMT International</span>
+    </a>
+    </div>
+    <div class="ask-ai__logos ask-ai__logos--bottom" aria-hidden="true">
+      <img src="assets/logos/" alt="ChatGPT" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='assets/logos/chatgpt.svg'}else{this.remove()}">
+      <img src="assets/logos/" alt="Claude" onerror="if(!this.dataset.t){this.dataset.t=1;this.src='assets/logos/claude.svg'}else{this.remove()}">
+    </div>
+  </div>
+</section>
+<div class="gmt-divider" aria-hidden="true"><i></i><i></i></div>
+<section class="map-section" id="map">
+  <div class="map-section__head">
+    <img class="map-bgimg" src="assets/logos/mapmapammmaaaappp.jfif" alt="">
+    <h2 class="map-section__title" data-i18n="map_title">Find us</h2>
+    <p class="map-section__sub" data-i18n="map_sub">Our location on the map</p>
+    <p class="map-section__addr" data-i18n="footer_address">N°006, Rue Hassen Ibn Nooman — El Menzah 7, Ariana 2091, Tunisia</p>
+    <p class="map-section__hours" data-i18n="map_hours">Working hours: Monday – Friday</p>
+  </div>
+  <div class="map-section__map">
+  <a class="map-card" id="mapLink" href="https://www.google.com/maps/search/?api=1&amp;query=GMT+International+El+Menzah+7+Ariana+Tunisia" target="_blank" rel="noopener noreferrer">
+    <img class="map-card__img" id="mapImg" src="assets/logos/locationaaa.png" alt="GMT International — Google Maps">
+    <span class="map-card__open" data-i18n="map_open">Open in Google Maps</span>
+  </a>
+  <iframe class="map-card__frame" id="mapFrame" title="GMT International — Google Maps" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="display:none"
+    data-src="https://www.google.com/maps?q=GMT+International+El+Menzah+7+Ariana+Tunisia&amp;output=embed&amp;t=k"></iframe>
+  </div>
+</section>
+<footer class="site-footer" id="contact">
+  <img class="footer-bg-img" src="assets/logos/lastfooter.jfif" alt="" aria-hidden="true">
+  <img src="assets/logos/site-logo.png" alt="" class="section-watermark" aria-hidden="true">
+  <div class="footer-grid">
+    <div>
+      <h4>GMT International</h4>
+      <address data-i18n="footer_address">
+        عدد006، نهج حسن ابن نعمان<br>
+        المنزه 7 - أريانة 2091، تونس
+      </address>
+      <p class="footer-contact-line">
+        <a href="tel:+21671232743">71 232 743</a>
+        <span>•</span>
+        <a href="mailto:contact@gmt-tn.com">contact@gmt-tn.com</a>
+      </p>
+  <div class="footer-social-row" aria-label="Social">
+        <a href="#" target="_blank" rel="noopener noreferrer" class="nav-social__icon" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5 3.66 9.15 8.44 9.94v-7.03H7.9v-2.9h2.54V9.85c0-2.51 1.5-3.9 3.78-3.9 1.1 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56v1.87h2.78l-.44 2.9h-2.34V22c4.78-.8 8.44-4.94 8.44-9.94z"/></svg></a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="nav-social__icon" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.3" cy="6.7" r="1.1" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" target="_blank" rel="noopener noreferrer" class="nav-social__icon" aria-label="YouTube" title="YouTube"><svg viewBox="0 0 24 24" width="21" height="21" fill="currentColor"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8zM9.6 15.6V8.4l6.3 3.6-6.3 3.6z"/></svg></a>
+        <a href="https://www.linkedin.com/company/get-market-today/about/" target="_blank" rel="noopener noreferrer" class="nav-social__icon" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.03-1.85-3.03-1.85 0-2.14 1.45-2.14 2.94v5.66H9.36V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a>
+      </div>
+    </div>
+    <div>
+      <h4 data-i18n="footer_links_title">روابط سريعة</h4>
+      <ul>
+        <li><a href="#hero" data-i18n="nav_home">الرئيسية</a></li>
+        <li><a href="#services" data-i18n="nav_services">خدماتنا</a></li>
+        <li><a href="#about" data-i18n="nav_about">من نحن</a></li>
+        <li><a href="#testimonials" data-i18n="nav_testimonials">آراء العملاء</a></li>
+        <li><a href="login.html">GMT eye</a></li>
+        <li><a href="become-partner.html" data-i18n="partner_nav">كن شريكاً</a></li>
+      </ul>
+    </div>
+    <div>
+      <h4 data-i18n="footer_sub_title">اشترك في نشرتنا</h4>
+      <p data-i18n="footer_sub_text">آخر أخبار الميرشاندايزينغ والتوزيع في تونس، مباشرة إلى بريدك.</p>
+      <form class="subscribe-form" id="subscribeForm">
+        <input type="email" required placeholder="بريدك الإلكتروني" data-i18n-placeholder="footer_sub_placeholder">
+        <button type="submit" data-i18n="footer_sub_btn">اشتراك</button>
+      </form>
+      <p class="form-note" id="subscribeNote"></p>
+    </div>
+  </div>
+</footer>
+<img class="chat-toggle-sticker" id="chatToggleSticker" src="assets/gem/gemassistanthelperchat.png" alt="">
+<div class="chat-stickers" id="chatStickers" aria-hidden="true">
+  <img class="chat-deco chat-deco--1" src="" alt="">  
+    <img class="chat-deco chat-deco--2" src="" alt=""> </div>
+<script src="script.js"></script>
+</body>
+</html>

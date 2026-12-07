@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>تسجيل الدخول — GMT eye</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="assets/logos/brandlogo.png.png" type="image/png">
+<link rel="stylesheet" href="style.css">
+
+<style>
+  .login-lang {
+    position: fixed;
+    top: 22px;
+    right: 22px;
+    z-index: 2;
+  }
+</style>
+</head>
+<body>
+
+<div class="login-page">
+  <div class="dots3 dots3--page dots3--pl" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="dots3 dots3--page dots3--pr" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="lang-switch lang-switch--dropdown login-lang" id="langSwitch" role="group" aria-label="اختيار اللغة">
+    <button type="button" class="lang-toggle" id="langToggle" aria-haspopup="true" aria-expanded="false">
+      <img class="lang-flag" id="langToggleFlag" src="assets/flags/tn.svg" alt=""><span class="lang-toggle__label" id="langToggleLabel">العربية</span>
+      <span class="lang-toggle__caret">▾</span>
+    </button>
+    <div class="lang-menu" id="langMenu">
+      <button type="button" data-lang="ar" class="lang-btn is-active"><img class="lang-flag" src="assets/flags/tn.svg" alt="">العربية</button>
+      <button type="button" data-lang="fr" class="lang-btn"><img class="lang-flag" src="assets/flags/fr.svg" alt="">Français</button>
+      <button type="button" data-lang="en" class="lang-btn"><img class="lang-flag" src="assets/flags/gb.svg" alt="">English (UK)</button>
+      <button type="button" data-lang="zh" class="lang-btn"><img class="lang-flag" src="assets/flags/cn.svg" alt="">中文</button>
+      <button type="button" data-lang="it" class="lang-btn"><img class="lang-flag" src="assets/flags/it.svg" alt="">Italiano</button>
+    </div>
+  </div>
+
+  <img class="login-bgimg" src="assets/logos/lastfooter.jfif" alt="">
+
+  <div class="login-card">
+    <img class="login-deco" src="" alt="" onerror="this.style.display='none'">
+    <div class="login-card__brand login-card__brand--logo">
+      <img class="login-logo" src="assets/logos/logo-home.png-removebg-.png" alt="GMT International" onerror="this.style.display='none'">
+    </div>
+    <p class="login-card__eyebrow" data-i18n="login_eyebrow">منصة GMT eye</p>
+
+    <h1 data-i18n="login_title">تسجيل الدخول</h1>
+    <p class="login-card__sub" data-i18n="login_subtitle">هذا الدخول مخصص حصرياً لعملائنا الحاليين الذين يملكون حساباً على GMT eye. لا يمكن إنشاء حساب جديد من هذه الصفحة.</p>
+
+    <p class="form-status" id="loginStatus"></p>
+
+    <form id="loginForm" novalidate>
+      <div class="field">
+        <label for="email" data-i18n="field_email">البريد الإلكتروني</label>
+        <input type="email" id="email" name="email" required placeholder="name@company.com">
+      </div>
+      <div class="field">
+        <label for="password" data-i18n="field_password">كلمة المرور</label>
+        <input type="password" id="password" name="password" required placeholder="••••••••">
+      </div>
+
+      <div class="login-row">
+        <label><input type="checkbox" id="remember"> <span data-i18n="remember_me">تذكرني</span></label>
+        <a href="#" id="forgotLink" data-i18n="forgot_password">نسيت كلمة المرور؟</a>
+      </div>
+
+      <button type="submit" class="login-submit" data-i18n="login_submit">دخول</button>
+    </form>
+
+    <p class="login-note" data-i18n="login_note">
+      لا تملك حساب عميل؟ <strong>يُرجى التواصل مباشرة مع فريق GMT International</strong> لتفعيل دخولك إلى المنصة.
+    </p>
+    <a href="index.html" class="back-link" data-i18n="back_link">← العودة إلى الموقع الرئيسي</a>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
